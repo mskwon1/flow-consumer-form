@@ -9,26 +9,26 @@ importers:
   .:
     dependencies:
       '@mskwon1/flow-api-client':
-        specifier: bus-20261216
-        version: 0.0.0-bus-20261216-80a8da1
+        specifier: 1.1.40
+        version: 1.1.40
       '@mskwon1/flow-repository-store':
-        specifier: bus-20261216
-        version: 0.0.0-bus-20261216-80a8da1(@mskwon1/flow-api-client@0.0.0-bus-20261216-80a8da1)
+        specifier: 0.2.54
+        version: 0.2.54(@mskwon1/flow-api-client@1.1.40)
 
 packages:
 
-  '@mskwon1/flow-api-client@0.0.0-bus-20261216-80a8da1':
-    resolution: {integrity: sha512-9JUlsKcfbWssWtmUVmSntS6fVIfyeYb3Fn7uUTG7EBWoLQn9uDonuX5wdwfApWka7SJf3hWbMLmMVRqd9DslTg==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-api-client/0.0.0-bus-20261216-80a8da1/5ef362c6015ada9973e27eb911c1160b180b9077}
+  '@mskwon1/flow-api-client@1.1.40':
+    resolution: {integrity: sha512-zYxz14pvbBhX+4OG2B7qPTX5pEVYUMGEvM/faxnoNKerE9774Uxk2s3F16MQ1KpvaIxzvb+VpslEPRMLOGas7Q==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-api-client/1.1.40/cc8f4256ba2217d956c5f96c85f760403b63adbb}
 
-  '@mskwon1/flow-repository-store@0.0.0-bus-20261216-80a8da1':
-    resolution: {integrity: sha512-HXPBW+YqNgmJug5Kvu8+1pPYJczgMkjv+8q1i9BdCjE5TAzrT7l1gl9GBzyw4q/AOtEOdmyIr1GfX6SrYwtqmw==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-repository-store/0.0.0-bus-20261216-80a8da1/8ba04e0f8a873d5ef970b136fe5d8b7e3bfcae6c}
+  '@mskwon1/flow-repository-store@0.2.54':
+    resolution: {integrity: sha512-ffg7UYghFYXvQm7zX12RlDsh+3qcRh87KfBxewqBbKOhzINj2cRai8rfkMgynT8p57UXL8oaeYQU6kj72SRkbQ==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-repository-store/0.2.54/b444603f02bd77d23ae629cf2667529122704d00}
     peerDependencies:
-      '@mskwon1/flow-api-client': ^0.0.0-bus-20261216-80a8da1
+      '@mskwon1/flow-api-client': ^1.1.40
 
 snapshots:
 
-  '@mskwon1/flow-api-client@0.0.0-bus-20261216-80a8da1': {}
+  '@mskwon1/flow-api-client@1.1.40': {}
 
-  '@mskwon1/flow-repository-store@0.0.0-bus-20261216-80a8da1(@mskwon1/flow-api-client@0.0.0-bus-20261216-80a8da1)':
+  '@mskwon1/flow-repository-store@0.2.54(@mskwon1/flow-api-client@1.1.40)':
     dependencies:
-      '@mskwon1/flow-api-client': 0.0.0-bus-20261216-80a8da1
+      '@mskwon1/flow-api-client': 1.1.40
