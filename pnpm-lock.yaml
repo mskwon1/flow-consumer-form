@@ -9,16 +9,16 @@ importers:
   .:
     dependencies:
       '@mskwon1/flow-api-client':
-        specifier: 1.1.38
-        version: 1.1.38
+        specifier: 0.0.0-pr21-a7eba9f
+        version: 0.0.0-pr21-a7eba9f
       '@mskwon1/flow-repository-store':
         specifier: 0.2.47
-        version: 0.2.47(@mskwon1/flow-api-client@1.1.38)
+        version: 0.2.47(@mskwon1/flow-api-client@0.0.0-pr21-a7eba9f)
 
 packages:
 
-  '@mskwon1/flow-api-client@1.1.38':
-    resolution: {integrity: sha512-+CYs5El/02e2izWCj6XgJoktBkCN8pu9TrruCHuZmOvj2TFsXNWER9poCQHKqpv0pFbgsgRQ38JTij/fh2u0Yw==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-api-client/1.1.38/9c07bb6951b0a8ee6ada06161fb22449ad244119}
+  '@mskwon1/flow-api-client@0.0.0-pr21-a7eba9f':
+    resolution: {integrity: sha512-qkVMJWt3p/HWHF4SJHXE0Q85WP5ixsgQc1mm14T1+gZambRes0WZMrYEBtzT0oJHNyGDLjN37Vptzp/LLeip9g==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-api-client/0.0.0-pr21-a7eba9f/db93c2c2529ff5584e55ab27d7e75dff770fcacf}
 
   '@mskwon1/flow-repository-store@0.2.47':
     resolution: {integrity: sha512-+zouN0cqQl8QUH5FJAcjabclBcYB5kBvbsMVARfGGVLipdSZmi9etHoodAjTEy5KMqTEh2PDBAnd2Due8jDjbw==, tarball: https://npm.pkg.github.com/download/@mskwon1/flow-repository-store/0.2.47/b4d4f2f837c1e877795a68932ae840e96b66b8f9}
@@ -27,8 +27,8 @@ packages:
 
 snapshots:
 
-  '@mskwon1/flow-api-client@1.1.38': {}
+  '@mskwon1/flow-api-client@0.0.0-pr21-a7eba9f': {}
 
-  '@mskwon1/flow-repository-store@0.2.47(@mskwon1/flow-api-client@1.1.38)':
+  '@mskwon1/flow-repository-store@0.2.47(@mskwon1/flow-api-client@0.0.0-pr21-a7eba9f)':
     dependencies:
-      '@mskwon1/flow-api-client': 1.1.38
+      '@mskwon1/flow-api-client': 0.0.0-pr21-a7eba9f
